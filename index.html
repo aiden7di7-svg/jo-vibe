@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JO Vibe - Smart Community-Based Tourism</title>
+    <meta name="description" content="Discover Jordan with JO Vibe - Safe, social, and affordable community-based tourism.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">JO Vibe</a>
+            <div class="nav-links">
+                <a href="#home" data-i18n="nav_home">Home</a>
+                <a href="#packages" data-i18n="nav_packages">Packages</a>
+                <a href="#features" data-i18n="nav_features">Features</a>
+                <a href="#about" data-i18n="nav_about">About</a>
+                <div class="lang-dropdown">
+                    <button id="lang-btn" class="lang-btn">
+                        <i class="fas fa-globe"></i> <span id="current-lang-label">English</span>
+                    </button>
+                    <div class="lang-menu" id="lang-menu">
+                        <a href="#" data-lang="en">English</a>
+                        <a href="#" data-lang="ar">عربي</a>
+                        <a href="#" data-lang="es">Español</a>
+                        <a href="#" data-lang="fr">Français</a>
+                    </div>
+                </div>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 data-i18n="hero_title">Experience Jordan Like Never Before</h1>
+            <p data-i18n="hero_subtitle">Safe, social, transparent, and affordable experiences for everyone.</p>
+            <a href="#packages" class="btn btn-primary" data-i18n="hero_cta">Explore Packages</a>
+        </div>
+    </section>
+
+    <!-- Problem & Solution -->
+    <section id="about" class="section">
+        <div class="container grid-2">
+            <div class="text-block">
+                <h2 data-i18n="problem_title">Why JO Vibe?</h2>
+                <p data-i18n="problem_desc">Traveling alone can be lonely and expensive. Unclear pricing and poor services often ruin the experience. We're here to change that.</p>
+            </div>
+            <div class="text-block highlight-bg">
+                <h2 data-i18n="solution_title">Our Solution</h2>
+                <p data-i18n="solution_desc">A smart platform connecting travelers with trusted local hubs. From solo hikers to families, we ensure safe, organized, and authentic journeys.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Smart Packages -->
+    <section id="packages" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-i18n="packages_title">Smart Packages</h2>
+            <div class="packages-grid">
+                <!-- Solo -->
+                <div class="card">
+                    <img src="assets/solo.png" alt="Solo Traveler">
+                    <div class="card-body">
+                        <h3 data-i18n="pkg_solo_title">Solo Traveler</h3>
+                        <p data-i18n="pkg_solo_desc">Join a group of like-minded explorers. Never travel alone again.</p>
+                        <a href="#" class="btn btn-outline" data-i18n="btn_book">Book Now</a>
+                    </div>
+                </div>
+                <!-- Friends -->
+                <div class="card">
+                    <img src="assets/friends.png" alt="Friends Group">
+                    <div class="card-body">
+                        <h3 data-i18n="pkg_friends_title">Friends Group</h3>
+                        <p data-i18n="pkg_friends_desc">Split the bill and effective cost sharing for your squad.</p>
+                        <a href="#" class="btn btn-outline" data-i18n="btn_book">Book Now</a>
+                    </div>
+                </div>
+                <!-- Family -->
+                <div class="card">
+                    <img src="assets/family.png" alt="Family Comfort">
+                    <div class="card-body">
+                        <h3 data-i18n="pkg_family_title">Family Comfort</h3>
+                        <p data-i18n="pkg_family_desc">Private, safe, and comfortable experiences for the whole family.</p>
+                        <a href="#" class="btn btn-outline" data-i18n="btn_book">Book Now</a>
+                    </div>
+                </div>
+                <!-- Foreign Tourist -->
+                <div class="card">
+                    <img src="assets/tourist.png" alt="Foreign Tourist">
+                    <div class="card-body">
+                        <h3 data-i18n="pkg_tourist_title">Foreign Tourist</h3>
+                        <p data-i18n="pkg_tourist_desc">All-inclusive authentic Jordanian experience with local guides.</p>
+                        <a href="#" class="btn btn-outline" data-i18n="btn_book">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="how_title">How It Works</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="icon-box"><i class="fas fa-search"></i></div>
+                    <h3 data-i18n="step_1_title">Choose Your Vibe</h3>
+                    <p data-i18n="step_1_desc">Select a package that fits your style.</p>
+                </div>
+                <div class="step">
+                    <div class="icon-box"><i class="fas fa-users"></i></div>
+                    <h3 data-i18n="step_2_title">Join a Hub</h3>
+                    <p data-i18n="step_2_desc">Connect with your group and guide.</p>
+                </div>
+                <div class="step">
+                    <div class="icon-box"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3 data-i18n="step_3_title">Enjoy the Ride</h3>
+                    <p data-i18n="step_3_desc">Travel safely with transparent pricing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Safety -->
+    <section id="features" class="section bg-pattern">
+        <div class="container">
+            <div class="features-box">
+                <h2 data-i18n="trust_title">Trust & Safety First</h2>
+                <ul class="features-list">
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="feat_1">Verified Guides & Ratings</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="feat_2">Transparent Pricing</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="feat_3">Live Seat Counter</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="feat_4">24/7 Community Support</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section cta-section">
+        <div class="container">
+            <h2 data-i18n="final_cta_title">Ready to Explore Jordan?</h2>
+            <a href="#" class="btn btn-primary" data-i18n="final_cta_btn">Join the Community</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">JO Vibe</div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p>&copy; 2026 JO Vibe. <span data-i18n="footer_rights">All rights reserved.</span></p>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-icon" id="chat-icon">
+            <div class="avatar">JO</div>
+        </div>
+        <div class="chatbot-window" id="chat-window">
+            <div class="chat-header">
+                <span>JO Chat</span>
+                <button id="close-chat">&times;</button>
+            </div>
+            <div class="chat-body">
+                <div class="message bot">
+                    <p data-i18n="chat_welcome">Hello! Welcome to JO Vibe. How can I help you plan your trip today?</p>
+                </div>
+                <div class="chat-options">
+                    <button class="chat-option" data-i18n="chat_opt_1">Find a Trip</button>
+                    <button class="chat-option" data-i18n="chat_opt_2">Package Details</button>
+                    <button class="chat-option" data-i18n="chat_opt_3">Support</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Package Detail Modal -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <img id="modal-img" src="" alt="Package Image">
+                <div class="modal-title-overlay">
+                    <h2 id="modal-title">Package Title</h2>
+                </div>
+            </div>
+            <div class="modal-body">
+                <p id="modal-desc" class="main-desc">Description goes here...</p>
+                
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <i class="fas fa-user-tag"></i>
+                        <div>
+                            <span class="label" data-i18n="lbl_guide">Guide</span>
+                            <strong id="modal-guide">Name</strong>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="label" data-i18n="lbl_location">Location</span>
+                            <strong id="modal-location">Place</strong>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <span class="label" data-i18n="lbl_time">Time</span>
+                            <strong id="modal-time">Date</strong>
+                        </div>
+                    </div>
+                    <div class="detail-item price-item">
+                        <i class="fas fa-tag"></i>
+                        <div>
+                            <span class="label" data-i18n="lbl_price">Price</span>
+                            <strong id="modal-price">00 JOD</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="facilities-section">
+                    <h3 data-i18n="lbl_facilities">Base Camp Facilities (Caravans)</h3>
+                    <ul id="modal-facilities" class="facilities-list-modal">
+                        <!-- Populated by JS -->
+                    </ul>
+                </div>
+
+                <div class="modal-actions">
+                    <button class="btn btn-primary" data-i18n="btn_confirm_booking">Confirm Booking</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
